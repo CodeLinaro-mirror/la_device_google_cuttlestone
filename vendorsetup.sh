@@ -1,0 +1,2 @@
+add_lunch_combo cuttlestone_x86_phone-userdebug
+add_lunch_combo cuttlestone_x86_64_phone-userdebug
