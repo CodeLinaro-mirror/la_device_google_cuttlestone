@@ -16,3 +16,6 @@
 
 add_lunch_combo cuttlestone_x86_phone-userdebug
 add_lunch_combo cuttlestone_x86_64_phone-userdebug
+
+export SDCLANG_AE_CONFIG="$(gettop)/device/google/cuttlestone/sdclang.json"
+export SDCLANG_CONFIG="$(gettop)/device/google/cuttlestone/sdclang.json"

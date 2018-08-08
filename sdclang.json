@@ -1,0 +1,9 @@
+{
+    "default": {
+        "SDCLANG": false,
+        "SDCLANG_PATH": "prebuilts/clang/host/linux-x86/clang-4691093/bin",
+        "SDCLANG_PATH_2": "prebuilts/clang/host/linux-x86/clang-4691093/bin",
+        "SDCLANG_FLAGS": "",
+        "SDCLANG_FLAGS_2": ""
+    }
+}
