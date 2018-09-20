@@ -37,3 +37,8 @@ PRODUCT_PROPERTY_OVERRIDES += vendor.display.disable_qti_bsp=1
 
 # Add Cuttlestone-specific resource overlays
 DEVICE_PACKAGE_OVERLAYS += device/google/cuttlestone/overlay
+
+# Add Cuttlefish platform tests
+platform_tests += CuttlefishRilTests
+platform_tests += CuttlefishWifiTests
+
