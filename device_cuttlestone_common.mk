@@ -39,3 +39,14 @@ DEVICE_PACKAGE_OVERLAYS += device/google/cuttlestone/overlay
 platform_tests += CuttlefishRilTests
 platform_tests += CuttlefishWifiTests
 
+# Add Widevine DRM
+PRODUCT_PROPERTY_OVERRIDES += \
+    drm.service.enabled=true
+PRODUCT_PACKAGES += \
+    drmserver \
+    libdrmdecrypt \
+    libdrmframework \
+    libdrmframework_jni \
+    libfwdlockengine \
+    liboemcrypto \
+    libwvdrmengine
