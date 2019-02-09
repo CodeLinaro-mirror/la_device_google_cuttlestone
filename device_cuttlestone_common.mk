@@ -23,6 +23,7 @@ PRODUCT_BOOT_JARS += tcmiface
 
 # IMS Extension module for Android Telephony
 PRODUCT_PACKAGES += ims-ext-common
+PRODUCT_BOOT_JARS += ims-ext-common
 
 # Android telephony extension
 PRODUCT_PACKAGES += telephony-ext
