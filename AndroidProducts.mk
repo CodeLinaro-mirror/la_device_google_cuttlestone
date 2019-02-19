@@ -17,3 +17,6 @@
 PRODUCT_MAKEFILES := \
 	cuttlestone_x86_phone:$(LOCAL_DIR)/device_cuttlestone_x86_phone.mk \
 	cuttlestone_x86_64_phone:$(LOCAL_DIR)/device_cuttlestone_x86_64_phone.mk \
+
+# TODO(b/124534788): Temporarily allow eng and debug LOCAL_MODULE_TAGS
+BUILD_BROKEN_ENG_DEBUG_TAGS := true
