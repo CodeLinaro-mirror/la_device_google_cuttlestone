@@ -1,8 +1,8 @@
 {
     "default": {
         "SDCLANG": false,
-        "SDCLANG_PATH": "prebuilts/clang/host/linux-x86/clang-r344140b/bin",
-        "SDCLANG_PATH_2": "prebuilts/clang/host/linux-x86/clang-r344140b/bin",
+        "SDCLANG_PATH": "prebuilts/clang/host/linux-x86/clang-r353983/bin",
+        "SDCLANG_PATH_2": "prebuilts/clang/host/linux-x86/clang-r353983/bin",
         "SDCLANG_FLAGS": "-fno-addrsig",
         "SDCLANG_FLAGS_2": ""
     }
