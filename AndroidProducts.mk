@@ -17,3 +17,7 @@
 PRODUCT_MAKEFILES := \
 	cuttlestone_x86_phone:$(LOCAL_DIR)/device_cuttlestone_x86_phone.mk \
 	cuttlestone_x86_64_phone:$(LOCAL_DIR)/device_cuttlestone_x86_64_phone.mk \
+
+COMMON_LUNCH_CHOICES := \
+	cuttlestone_x86_phone-userdebug \
+	cuttlestone_x86_64_phone-userdebug \
