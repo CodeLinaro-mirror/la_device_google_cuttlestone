@@ -51,3 +51,8 @@ PRODUCT_PACKAGES += \
     libfwdlockengine \
     liboemcrypto \
     libwvdrmengine
+
+# Force virtual displays to use HWC (this is automatic in upstream cuttlefish)
+PRODUCT_PROPERTY_OVERRIDES += \
+    vendor.display.vds_allow_hwc=1
+
