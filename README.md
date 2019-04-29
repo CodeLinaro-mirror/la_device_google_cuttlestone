@@ -49,8 +49,9 @@ for more details. What follows are specific setup instructions for Cuttlestone:
   architecture available. You can see the CPU architectures available in each
   zone [here](https://cloud.google.com/compute/docs/regions-zones/).
 * The scripts in `device/google/cuttlefish_common/` assume that you have set the
-  default zone for your project:
+  Google Cloud default project and zone:
   ```shell
+  gcloud config set project ${PROJECT}
   gcloud config set compute/zone ${ZONE}
   ```
 * To test your GCE setup, ensure that you can perform the following operations:
