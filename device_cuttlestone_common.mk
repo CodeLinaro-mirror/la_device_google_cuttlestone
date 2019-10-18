@@ -56,3 +56,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     vendor.display.vds_allow_hwc=1
 
+# Enable GMS
+GMS_ENABLE_OPTIONAL_MODULES := true
+USE_GMS_STANDARD_CONFIG := true
+$(call inherit-product-if-exists, vendor/partner_gms/products/gms.mk)
